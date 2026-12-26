@@ -1,5 +1,6 @@
 import { defineApp } from "convex/server";
 import { v } from "convex/values";
+import staticHosting from "@convex-dev/static-hosting/convex.config";
 
 // Declaring the variable gives a typed `env.WORKOS_CLIENT_ID` and makes
 // deploys fail early if it is not set on the Convex deployment.
@@ -11,5 +12,9 @@ const app = defineApp({
     WORKOS_CLIENT_ID: v.string(),
   },
 });
+
+// Serve the built frontend from Convex itself (convex.site) so the app has
+// a public URL without a separate hosting account.
+app.use(staticHosting, { httpPrefix: "/" });
 
 export default app;

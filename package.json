@@ -8,9 +8,11 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "deploy": "npx @convex-dev/static-hosting deploy"
   },
   "dependencies": {
+    "@convex-dev/static-hosting": "^0.2.2",
     "@convex-dev/workos": "^0.0.3",
     "@workos-inc/authkit-react": "^0.16.3",
     "convex": "^1.52.0",

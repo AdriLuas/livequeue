@@ -85,3 +85,10 @@ describing AuthKit configuration for dev/preview/prod.
   (or Convex-managed provisioning), public GitHub repo, frontend deploy,
   seed demo queue, submit form. No accounts created, nothing deployed or
   submitted yet.
+- 26 Dec 2026 evening: Convex project `livequeue` (team jeocuan) created,
+  dev + prod deployments live, WorkOS AuthKit Convex-managed provisioned for
+  dev and prod. Frontend hosted on Convex static hosting:
+  https://posh-cuttlefish-517.convex.site (prod backend
+  posh-cuttlefish-517.convex.cloud). WorkOS prod redirect URI + CORS origin
+  registered for that domain. Remaining: public GitHub repo, signed-in
+  end-to-end test, submit form.
